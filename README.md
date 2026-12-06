@@ -1,25 +1,39 @@
-# Business Sales & Profitability Intelligence Dashboard
+# 📊 Business Sales & Profitability Intelligence Dashboard
 
-## Project Overview
-This project analyzes retail sales and profitability data to identify business performance trends, profitable products, loss-making products, and opportunities to improve profitability.
+## 🚀 Project Overview
 
-The project uses Python, SQL, and Power BI to transform raw sales data into actionable business insights.
+The **Business Sales & Profitability Intelligence Dashboard** is an end-to-end Business Analytics project that analyzes retail sales data to identify business performance trends, profitable products, loss-making products, and opportunities to improve profitability.
 
-## Tools & Technologies
-- **Python:** Pandas, data cleaning, and exploratory data analysis
-- **SQL:** SQLite and business queries
-- **Power BI:** Interactive dashboards and data visualization
-- **Dataset:** Sample Superstore retail sales data
+This project combines **Python, SQL, and Power BI** to transform raw retail sales data into meaningful business insights and support data-driven decision-making.
 
-## Project Workflow
-1. Clean and prepare the sales data using Python.
-2. Load the cleaned data into an SQLite database.
-3. Use SQL queries to analyze sales, profit, categories, regions, and products.
-4. Build Power BI dashboards to visualize business performance.
-5. Identify opportunities to reduce losses and improve profitability.
+## 🛠️ Tools & Technologies
 
-## Key Business Metrics
-| Metric | Result |
+- **Python:** Pandas, Data Cleaning, Exploratory Data Analysis (EDA)
+- **SQL:** SQLite, Business Data Analysis, SQL Queries
+- **Power BI:** Interactive Dashboards, Data Visualization, KPI Analysis
+- **Dataset:** Sample Superstore Retail Sales Dataset
+- **Version Control:** Git & GitHub
+
+## 🎯 Project Objectives
+
+- Analyze overall sales and profitability.
+- Identify high-performing and loss-making products.
+- Compare business performance across regions and categories.
+- Understand the relationship between discounts and profitability.
+- Provide actionable business recommendations.
+
+## 🔄 Project Workflow
+
+1. Import and clean raw retail sales data using Python.
+2. Perform exploratory data analysis to understand business patterns.
+3. Load cleaned data into an SQLite database.
+4. Execute SQL queries to analyze sales, profit, categories, regions, and products.
+5. Develop interactive Power BI dashboards.
+6. Generate business insights and recommendations.
+
+## 📈 Key Business Metrics
+
+| Business Metric | Result |
 |---|---:|
 | Total Sales | 2,326,534.35 |
 | Total Profit | 292,296.81 |
@@ -28,52 +42,137 @@ The project uses Python, SQL, and Power BI to transform raw sales data into acti
 | Total Customers | 804 |
 | Total Products | 1,862 |
 
-## Key Insights
-- Technology achieved a profit margin of approximately 17.45%.
-- Office Supplies achieved a profit margin of approximately 17.22%.
-- Furniture had a comparatively low profit margin of approximately 2.61%.
-- The West region had the highest regional profit margin at approximately 14.98%.
-- Tables and Bookcases were among the loss-making product subcategories.
-- Higher discounts were associated with lower profitability in the analyzed data.
-- Texas recorded the largest state-level loss in the analysis.
+## 💡 Key Business Insights
 
-## Power BI Dashboard Pages
+- **Technology** achieved the highest category profit margin of approximately 17.45%.
+- **Office Supplies** achieved a profit margin of approximately 17.22%.
+- **Furniture** had a comparatively low profit margin of approximately 2.61%.
+- **West Region** recorded the highest regional profit margin at approximately 14.98%.
+- **Tables and Bookcases** were among the loss-making product subcategories.
+- Higher discounts were associated with lower profitability in the analyzed dataset.
+- **Texas** recorded the largest state-level loss.
+
+## 📊 Power BI Dashboard
 
 ### 1. Executive Dashboard
-- Total Sales, Total Profit, Profit Margin, and Total Orders KPIs
-- Monthly Sales and Profit trends
-- Regional Sales and Profit comparison
-- Category performance and profit margin analysis
+
+Provides an overview of business performance through:
+
+- Total Sales, Total Profit, Profit Margin, and Total Orders KPIs.
+- Monthly Sales and Profit Trends.
+- Regional Sales and Profit Comparison.
+- Category-wise Sales and Profitability Analysis.
+
+![Executive Dashboard](Screenshots/Executive_Dashboard.png)
 
 ### 2. Product Profitability Analysis
-- Top 10 most profitable products
-- Top 10 loss-making products
-- Product-level opportunities to improve profitability
 
-## Business Recommendations
-- Review pricing and discount strategies for loss-making products.
-- Investigate the low profitability of Furniture, especially Tables and Bookcases.
-- Study successful regional and category performance to identify improvement opportunities.
-- Monitor profit margins alongside sales to support better business decisions.
+Focuses on product-level performance through:
 
-## Project Structure
+- Top 10 Most Profitable Products.
+- Top 10 Loss-Making Products.
+- Identification of product-level profitability improvement opportunities.
+
+![Product Analysis Dashboard](Screenshots/Product_Analysis.png)
+
+## 📌 Business Recommendations
+
+1. Review pricing and discount strategies for loss-making products.
+2. Investigate low profitability in Furniture, especially Tables and Bookcases.
+3. Study successful regional and category performance to identify improvement opportunities.
+4. Monitor profit margins alongside sales to support better business decisions.
+
+## 📁 Project Structure
+
 ```text
 Business_Sales_Analytics/
+│
 ├── data/
+│   ├── sample_-_superstore.xls
+│   ├── cleaned_superstore.csv
+│   └── loss_making_states.csv
+│
 ├── python/
+│   └── load_data.py
+│
 ├── sql/
+│   ├── Create_database.py
+│   ├── verify_data.py
+│   └── superstore.db
+│
 ├── powerbi/
 │   └── Business_Sales_Analytics.pbix
-└── README.md
+│
+├── Screenshots/
+│   ├── Executive_Dashboard.png
+│   └── Product_Analysis.png
+│
+├── README.md
+└── .gitignore
 ```
 
-## How to Use
-1. Review the Python scripts for data preparation and analysis.
-2. Explore the SQL scripts for business queries.
-3. Open `powerbi/Business_Sales_Analytics.pbix` using Power BI Desktop.
-4. Interact with the dashboard to explore sales and profitability.
+## ▶️ How to Run the Project
 
-## Conclusion
-This project demonstrates how Python, SQL, and Power BI can be combined to analyze retail data, understand business performance, and support data-driven decisions.
+### Prerequisites
 
-*Note: Metrics and insights are based on the analyzed Superstore dataset. Results may vary if the source data or cleaning process changes.*
+- Python installed
+- Power BI Desktop
+- Git
+
+### Step 1: Install Required Libraries
+
+```bash
+python -m pip install pandas openpyxl xlrd
+```
+
+### Step 2: Run Python Data Analysis
+
+```bash
+python python/load_data.py
+```
+
+### Step 3: Create the SQL Database
+
+```bash
+python sql/Create_database.py
+```
+
+### Step 4: Verify Business Metrics
+
+```bash
+python sql/verify_data.py
+```
+
+### Step 5: Open Power BI Dashboard
+
+Open:
+
+`powerbi/Business_Sales_Analytics.pbix`
+
+Use Power BI Desktop to explore the interactive reports.
+
+**Note:** The original dataset and generated database are excluded from this GitHub repository through `.gitignore`. You need the source dataset in the `data` folder to execute the complete Python and SQL workflow.
+
+## 🏆 Skills Demonstrated
+
+- Python Programming
+- Data Cleaning and Transformation
+- Exploratory Data Analysis (EDA)
+- SQL and Database Management
+- Business Intelligence
+- Power BI Dashboard Development
+- Data Visualization
+- Business Analysis
+- Git and GitHub
+
+## 📝 Conclusion
+
+This project demonstrates an end-to-end Business Analytics workflow using Python, SQL, and Power BI.
+
+It converts retail sales data into meaningful insights, identifies profitability challenges, and provides actionable recommendations to support business decision-making.
+
+---
+
+**Project Domain:** Business Analytics | Retail Analytics | Profitability Analysis
+
+**Developed using:** Python | SQL | Power BI
